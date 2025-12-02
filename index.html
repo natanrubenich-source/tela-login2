@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Signature&family=Momo+Trust+Display&display=swap" rel="stylesheet">
+
+    <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(135deg, #91a3f6 , #a274d1);
+    display: flex;
+    align-items: center;      /*  Alinha na Vertical   */
+    justify-content: center; /*  Alinha na Horizontal */
+}
+
+.login-container{
+    background: white; /* Cor do fundo do card*/
+    border-radius: 20px;
+    padding: 50px 40px;
+    text-align: center;
+    width: 300px;
+    position: relative;
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+.login-container h2{
+    margin-bottom: 35px;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #2d3748;
+}
+
+.login-container input{
+    width: 100%;
+    padding: 18px 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    border: 2px solid #e5dfea;
+    transition: all 0.3s ease;   
+    outline: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.login-container input:focus{
+    outline: none;
+    border-color: #c3ceff;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.login-container button{
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color:white;
+    font-size: 18px;
+    font-weight: 550;
+    cursor:pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.login-container button:hover{
+    transform: translateY(-4px);
+    background: linear-gradient(135deg, #5d77ea, #70469a);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.login-container button:active{
+    transform: translateY(0);
+}
+
+.login-container p{
+    margin-top: 20px;
+    color: #667eea;
+    opacity: 65%;
+    cursor: pointer;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.login-container p:hover{
+    color: #264bf3 ;
+}
+
+    </style>
+</head>
+
+<body>
+    <div class="login-container">
+        <h2>Login</h2>
+        <form>
+            <input type="text" placeholder="Login" required>
+            <input type="password" placeholder="Senha" required>
+            <button type="submit">Entrar</button>
+        </form>
+        <p>Esqueceu a senha?</p>
+    </div>
+</body>
+</html>
